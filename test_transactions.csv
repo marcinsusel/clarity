@@ -1,0 +1,7 @@
+date,description,amount,currency,category
+2023-10-01,Salary,5000,USD,Income
+2023-10-02,Rent,-1500,USD,Housing
+2023-10-03,Grocery Store,-150.50,USD,Food
+2023-10-04,Netflix,-15.99,USD,Entertainment
+2023-10-05,Freelance Project,1200,USD,Income
+2023-10-06,Gas Station,-60,USD,Transport
